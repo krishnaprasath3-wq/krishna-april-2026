@@ -1,0 +1,14 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="16.472977999999888">
+<testsuite name="rows.spec.js" timestamp="2026-05-10T07:15:34.225Z" hostname="chromium" tests="1" failures="0" skipped="0" time="13.329" errors="0">
+<testcase name="rowsandcolumns" classname="rows.spec.js" time="13.329">
+<system-out>
+<![CDATA[rowsandcolumns
+no of columns: [33m4[39m
+no fo rows: [33m5[39m
+
+[[ATTACHMENT|test-results\rows-rowsandcolumns-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
